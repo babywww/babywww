@@ -7,5 +7,5 @@
 * 🛠 **Tech Stack:** Python (`NumPy`, `PyVista`, `Matplotlib`, `Pygame`, `SQLite3`), Git.
 
 #### 📌 Featured Projects
-1. **[3D Attractors Visualiser]([https://github.com](https://github.com/babywww/3d-attractors-visualisation))** — Interactive 3D numerical simulation of chaotic ODE systems (Lorenz, Rössler, Aizawa, Thomas) built with a custom 4th-order Runge–Kutta (`RK4`) integrator and `PyVista`.
-2. **[Dinosour — 2D Arcade Runner]([https://github.com](https://github.com/nikkoz0/Dinosour))** — Modular 2D arcade game (`Pygame` + `SQLite3`) built as a 2-person capstone project for Yandex Lyceum (core game engine, physics, collision system, and persistent leaderboard).
+1. **[3D Attractors Visualiser](https://github.com/babywww/3d-attractors-visualisation)** — Interactive 3D numerical simulation of chaotic ODE systems (Lorenz, Rössler, Aizawa, Thomas) built with a custom 4th-order Runge–Kutta (`RK4`) integrator and `PyVista`.
+2. **[Dinosour — 2D Arcade Runner](https://github.com/nikkoz0/Dinosour)** — Modular 2D arcade game (`Pygame` + `SQLite3`) built as a 2-person capstone project for Yandex Lyceum (core game engine, physics, collision system, and persistent leaderboard).
